@@ -21,3 +21,4 @@ This repository serves as a sandbox environment for testing and exploring the ca
 - Test Kiro's code generation and editing capabilities
 - Experiment with AI-assisted development workflows
 - Prototype new ideas in a safe environment
+- Collaborate with AI to accelerate development
