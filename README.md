@@ -21,3 +21,11 @@ This repository serves as a sandbox environment for testing and exploring the ca
 - Test Kiro's code generation and editing capabilities
 - Experiment with AI-assisted development workflows
 - Prototype new ideas in a safe environment
+
+## Contributing
+
+Contributions are welcome! Feel free to open issues or submit pull requests with new experiments, examples, or improvements. Since this is a test repository, there are no strict guidelines — just have fun and explore.
+
+## License
+
+This project is available under the MIT License.
