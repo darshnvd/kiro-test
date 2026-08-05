@@ -1,5 +1,8 @@
 # kiro-test
 
+![GitHub repo size](https://img.shields.io/github/repo-size/darshnvd/kiro-test)
+![GitHub open PRs](https://img.shields.io/github/issues-pr/darshnvd/kiro-test)
+
 A playground repository for experimenting with Kiro AI Assistant (KAA).
 
 ## About
@@ -21,3 +24,11 @@ This repository serves as a sandbox environment for testing and exploring the ca
 - Test Kiro's code generation and editing capabilities
 - Experiment with AI-assisted development workflows
 - Prototype new ideas in a safe environment
+
+## Contributing
+
+Feel free to open issues or pull requests to experiment with workflows. Since this is a playground repo, there are no strict contribution guidelines — just have fun and learn!
+
+## License
+
+This project is unlicensed — use it however you like.
